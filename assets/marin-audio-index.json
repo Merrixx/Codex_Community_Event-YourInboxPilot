@@ -1,0 +1,162 @@
+[
+  {
+    "id": "greet-sir",
+    "text": "Good morning, Sir.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#572220c4956509c78bc1d40c8e53467b332bc2de264ab44e498f64d0a6fd187b",
+    "category": "greeting",
+    "status": "static",
+    "contentHash": "cbeea8caf244e7d862761f65ca73fa989b248c00f64cec73dcbd20de2f211963"
+  },
+  {
+    "id": "greet-maam",
+    "text": "Good morning, ma'am.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#c993391162d4b16ca45f1b42b2360b7276e978324ecbbb200173b890977915e0",
+    "category": "greeting",
+    "status": "static",
+    "contentHash": "d2438bb935a0361bb5af8e6e25f5dbafaade2ef1365b47773071fcdff25f3507"
+  },
+  {
+    "id": "greet-malik",
+    "text": "Good morning, Malik.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#4edea2b93857b46da0f5f4ac5cb662894eac563549766fc55c77f8932d56a5d2",
+    "category": "greeting",
+    "status": "static",
+    "contentHash": "97dd8692438308d88402cc003b3e97df3fd552e0daec805dc543a96f2c2c3773"
+  },
+  {
+    "id": "greet-none",
+    "text": "Good morning.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#8bb7a015820e8aead51e61842bddf7313b622664fd3e69b1dfe67bee4f6b69a7",
+    "category": "greeting",
+    "status": "static",
+    "contentHash": "1c725490db5b00fb00089d85bc3a29983b8056b9cedc6792e4c6a5a2c6784958"
+  },
+  {
+    "id": "count",
+    "text": "You have three important updates today.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#7e801783d26d58a25cc17e3800ca471d4b7ea2addc098740e37bfdd40de93435",
+    "category": "count",
+    "status": "static",
+    "contentHash": "e1b1567fb335bba330c3b770c67ecf4e21db7a3d84b8b7c101d686ad3d757273"
+  },
+  {
+    "id": "application",
+    "text": "First, your job application.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#50c58c536818c8957735af686e11fefca6d9151923aa8a53f459e3529a4e8acd",
+    "category": "application",
+    "status": "static",
+    "contentHash": "0899c0815b952044ef417deffc69463f8b9b0855242762b47a19043d3c0965e3"
+  },
+  {
+    "id": "interview",
+    "text": "Good news. You've been invited to an interview.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#bc3711f4753aaeec996b89832683659563e23d49c6a073537978431e0f726fc6",
+    "category": "interview",
+    "status": "static",
+    "contentHash": "7ed79d1c60a1aef378ca9a41d829ee8db3a1945f9e665cde0e5b4a9af735f16e"
+  },
+  {
+    "id": "membership",
+    "text": "Your membership is approaching its renewal date.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#c4977c2b7354437baa22f16bf21f6f7821090c06ac2f7edb35a64ab4627c0ffd",
+    "category": "membership",
+    "status": "static",
+    "contentHash": "d0e5af6e1b4295f10601cfe5cfa721e8f60382b3a6a0a0dd7ee611ef0881dd02"
+  },
+  {
+    "id": "payment",
+    "text": "There's also an outstanding payment.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#e73ab8820a474125b3a503c334a7cd6c04c98829e2ca8c9a16b8913ad4c109ee",
+    "category": "payment",
+    "status": "static",
+    "contentHash": "23e7af60b30ca195bddc679c8e10ff8f33920b2d1b00eb3b99820d571dce2e1c"
+  },
+  {
+    "id": "deadline",
+    "text": "Here's the deadline to keep in mind.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#ab3b71c7fa705100aed7253d98824f98c45c933ea95300dfbf8c6b8e10761815",
+    "category": "deadline",
+    "status": "static",
+    "contentHash": "6c26a1ddf4fd5b421f398800973f5c185202384740b92e542198cac2b83ce875"
+  },
+  {
+    "id": "conflict",
+    "text": "There's a calendar conflict.",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#de8f27a8826b15cb7e5635e5e8f2f60a616229191cf86dab750cc637426a3d51",
+    "category": "conflict",
+    "status": "static",
+    "contentHash": "5246413c3e3e5fa65fabedc6690b728816d82a2b32991dda141081f907c09ca6"
+  },
+  {
+    "id": "conclusion",
+    "text": "Shall we go through them together?",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/marin-voice-lines.json#bfdfe3555c7b54845a259f14dc4b8853c952a0efffbf7f999835b1e7f10c7437",
+    "category": "conclusion",
+    "status": "static",
+    "contentHash": "9ebbc8dfc67c2712ed3bfb3b61f3dc02c59f626f45ce030f1b7b634e9cf95aa6"
+  },
+  {
+    "id": "briefing-sir",
+    "text": "Good morning, Sir. You have three important updates today. First, your job application. Good news. You've been invited to an interview. Northstar Studio proposed Tuesday, December first, at two p.m. Berlin time. Reply by noon Monday. There's a calendar conflict. Your capstone rehearsal ends at two fifteen. Your membership is approaching its renewal date. Motion Gym renews December third at thirty-nine euros and ninety cents a month. Here's the deadline to keep in mind. Reply by six p.m. Sunday to cancel. There's also an outstanding payment. Havel Energy is waiting on twenty-seven euros and sixty cents by nine a.m. Monday. Shall we go through them together?",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/briefing-sir.wav",
+    "category": "briefing",
+    "status": "static",
+    "contentHash": "c88c12b59feaf01b71cf7fa88664579a45f12e76d8d758bef6ef357a3cec99bb"
+  },
+  {
+    "id": "briefing-maam",
+    "text": "Good morning, ma'am. You have three important updates today. First, your job application. Good news. You've been invited to an interview. Northstar Studio proposed Tuesday, December first, at two p.m. Berlin time. Reply by noon Monday. There's a calendar conflict. Your capstone rehearsal ends at two fifteen. Your membership is approaching its renewal date. Motion Gym renews December third at thirty-nine euros and ninety cents a month. Here's the deadline to keep in mind. Reply by six p.m. Sunday to cancel. There's also an outstanding payment. Havel Energy is waiting on twenty-seven euros and sixty cents by nine a.m. Monday. Shall we go through them together?",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/briefing-maam.wav",
+    "category": "briefing",
+    "status": "static",
+    "contentHash": "724151c60f96006a25b36b28e8af213752cf91afc8a082984b6e9fd0898b2c9d"
+  },
+  {
+    "id": "briefing-malik",
+    "text": "Good morning, Malik. You have three important updates today. First, your job application. Good news. You've been invited to an interview. Northstar Studio proposed Tuesday, December first, at two p.m. Berlin time. Reply by noon Monday. There's a calendar conflict. Your capstone rehearsal ends at two fifteen. Your membership is approaching its renewal date. Motion Gym renews December third at thirty-nine euros and ninety cents a month. Here's the deadline to keep in mind. Reply by six p.m. Sunday to cancel. There's also an outstanding payment. Havel Energy is waiting on twenty-seven euros and sixty cents by nine a.m. Monday. Shall we go through them together?",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/briefing-malik.wav",
+    "category": "briefing",
+    "status": "static",
+    "contentHash": "6f7c058f023cd69ad0858f7cc9c424df8d4df571e22bdeda1e383a0ce8625f79"
+  },
+  {
+    "id": "briefing-none",
+    "text": "Good morning. You have three important updates today. First, your job application. Good news. You've been invited to an interview. Northstar Studio proposed Tuesday, December first, at two p.m. Berlin time. Reply by noon Monday. There's a calendar conflict. Your capstone rehearsal ends at two fifteen. Your membership is approaching its renewal date. Motion Gym renews December third at thirty-nine euros and ninety cents a month. Here's the deadline to keep in mind. Reply by six p.m. Sunday to cancel. There's also an outstanding payment. Havel Energy is waiting on twenty-seven euros and sixty cents by nine a.m. Monday. Shall we go through them together?",
+    "voice": "marin",
+    "language": "en",
+    "location": "assets/briefing-none.wav",
+    "category": "briefing",
+    "status": "static",
+    "contentHash": "5e5577a9a4b6352e3138ecc84d2eb2eb55b5c50ccec07011958c66aa6d6b87cc"
+  }
+]

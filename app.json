@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "YourInboxPilot",
+    "slug": "yourinboxpilot",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "inboxpilot",
+    "ios": { "bundleIdentifier": "dev.inboxpilot.demo" },
+    "android": { "package": "dev.inboxpilot.demo", "versionCode": 2, "blockedPermissions": ["android.permission.RECORD_AUDIO"] },
+    "plugins": ["./scripts/with-android-loopback.cjs"],
+    "web": { "bundler": "metro", "name": "YourInboxPilot" }
+  }
+}
